@@ -15,6 +15,4 @@ rust_library_host {
         "libunicode_width",
     ],
     compile_multilib: "first",
-    product_available: true,
-    vendor_available: true,
 }
